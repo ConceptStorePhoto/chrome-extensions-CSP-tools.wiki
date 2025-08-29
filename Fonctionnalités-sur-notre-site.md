@@ -5,3 +5,4 @@ Permet de sauvegarder jusqu'à 3 plages de dates.
 
 <img width="500" height="auto" alt="Capture d'écran 2025-08-29 132532-2" src="https://github.com/user-attachments/assets/7cd86dbf-9e23-4ecf-8874-6d9fe47cd126" />
 
+### ...
